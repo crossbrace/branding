@@ -22,4 +22,4 @@ The following logos with a dark stroke are available:
 
 ## License
 
-The Crossbrace branding assets are owned by Crossbrace and are covered by copyright law. You may use the branding assets for yur own private personal projects, but for all other uses, you must obtain permission from Crossbrace. Please contact us at branding@crossbrace.io to obtain permission for use of the branding assets.
+The Crossbrace branding assets are owned by Crossbrace and are covered by copyright law. You may use the branding assets for your own private personal projects, but for all other uses, you must obtain permission from Crossbrace. Please contact us at branding@crossbrace.io to obtain permission for use of the branding assets.
